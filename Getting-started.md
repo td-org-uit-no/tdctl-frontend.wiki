@@ -82,7 +82,7 @@ For the backend, we'll need to `cd` into the root directory of `tdctl_api`. Like
 ```sh
 pipenv sync
 ```
-This command will install the exact packages (and the versions of them) we have specified in the Pipfile. It might take a little while, and may also update the Pipfile.lock file in the process. Once it's done, it will tell us to enter our newly created environment with the following command:
+This command will install the exact packages (and the versions of them) we have specified in the Pipfile. It might take a little while. Once it's done, it will tell us to enter our newly created environment with the following command:
 ```sh
 pipenv shell
 ```
